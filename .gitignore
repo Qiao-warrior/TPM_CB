@@ -2,9 +2,4 @@ __pycache__/
 *.py[cod]
 *.egg-info/
 .venv/
-.pytest_cache/
 .mypy_cache/
-validation/cases/*.npz
-validation/cases/*.npy
-validation/*.npz
-validation/*.npy

@@ -17,11 +17,8 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-validation = ["pytest>=7"]
 geometry = ["numpy", "trimesh", "shapely", "scipy", "pymeshfix"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/asteroid_tpm"]
 
-[tool.pytest.ini_options]
-testpaths = ["tests"]
