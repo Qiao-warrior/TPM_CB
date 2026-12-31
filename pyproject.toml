@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "asteroid-tpm"
+version = "0.1.0"
+description = "Python implementation of a single-asteroid thermophysical model for contact-binary neck studies"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Asteroid TPM Python contributors"}]
+dependencies = [
+  "numpy>=1.23",
+  "scipy>=1.9",
+  "numba>=0.56",
+]
+
+[project.optional-dependencies]
+validation = ["pytest>=7"]
+geometry = ["numpy", "trimesh", "shapely", "scipy", "pymeshfix"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/asteroid_tpm"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
